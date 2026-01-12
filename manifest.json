@@ -1,0 +1,18 @@
+{
+    "name": "Video Player Mini App",
+    "short_name": "VideoApp",
+    "description": "Простое мини-приложение с видео плеером для Telegram",
+    "version": "1.0.0",
+    "manifest_version": 2,
+    "start_url": "/index.html",
+    "display": "standalone",
+    "theme_color": "#0088cc",
+    "background_color": "#ffffff",
+    "icons": [
+        {
+            "src": "https://img.icons8.com/color/96/000000/telegram-app--v1.png",
+            "sizes": "96x96",
+            "type": "image/png"
+        }
+    ]
+}

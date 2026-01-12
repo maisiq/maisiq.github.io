@@ -1,0 +1,264 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+}
+
+body {
+    background: var(--tg-theme-bg-color, #ffffff);
+    color: var(--tg-theme-text-color, #222222);
+    min-height: 100vh;
+    padding: 10px;
+    transition: background 0.3s, color 0.3s;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 15px;
+}
+
+/* Заголовок */
+header {
+    text-align: center;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid var(--tg-theme-secondary-bg-color, #f0f0f0);
+}
+
+h1 {
+    color: var(--tg-theme-text-color, #0088cc);
+    margin-bottom: 8px;
+    font-size: 24px;
+}
+
+h1 i {
+    margin-right: 10px;
+    color: #0088cc;
+}
+
+.subtitle {
+    color: var(--tg-theme-hint-color, #999999);
+    font-size: 14px;
+}
+
+/* Видео контейнер */
+.video-container {
+    background: var(--tg-theme-secondary-bg-color, #f8f9fa);
+    border-radius: 15px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+video {
+    width: 100%;
+    display: block;
+    background: #000;
+}
+
+.video-info {
+    padding: 15px;
+}
+
+.video-info h3 {
+    margin-bottom: 8px;
+    font-size: 18px;
+}
+
+.video-desc {
+    color: var(--tg-theme-hint-color, #666);
+    font-size: 14px;
+    margin-bottom: 12px;
+    line-height: 1.4;
+}
+
+.video-stats {
+    display: flex;
+    gap: 15px;
+    font-size: 12px;
+    color: var(--tg-theme-hint-color, #888);
+}
+
+.video-stats i {
+    margin-right: 5px;
+}
+
+/* Кнопки действий */
+.actions {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+.btn-primary {
+    background: var(--tg-theme-button-color, #0088cc);
+    color: var(--tg-theme-button-text-color, #ffffff);
+}
+
+.btn-secondary {
+    background: var(--tg-theme-secondary-bg-color, #6c757d);
+    color: var(--tg-theme-button-text-color, #ffffff);
+}
+
+.btn-success {
+    background: #28a745;
+    color: white;
+}
+
+/* Сетка кнопок */
+.button-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.grid-btn {
+    background: var(--tg-theme-secondary-bg-color, #f8f9fa);
+    border: 1px solid var(--tg-theme-section-bg-color, #e9ecef);
+    border-radius: 10px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+    color: var(--tg-theme-text-color, #333);
+}
+
+.grid-btn:hover {
+    background: var(--tg-theme-section-bg-color, #e9ecef);
+    transform: translateY(-2px);
+}
+
+.grid-btn i {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.grid-btn span {
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* Информационная секция */
+.info-section {
+    background: var(--tg-theme-secondary-bg-color, #f8f9fa);
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.info-section h3 {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.features {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.feature {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.feature i {
+    font-size: 20px;
+    color: #0088cc;
+}
+
+.feature span {
+    font-size: 12px;
+    color: var(--tg-theme-hint-color, #666);
+}
+
+/* Статус */
+.status {
+    background: var(--tg-theme-secondary-bg-color, #f8f9fa);
+    border-radius: 10px;
+    padding: 12px;
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 14px;
+    color: var(--tg-theme-hint-color, #666);
+}
+
+/* Кнопка Telegram */
+.btn-telegram {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(135deg, #0088cc, #34b7f1);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: transform 0.2s;
+}
+
+.btn-telegram:hover {
+    transform: translateY(-2px);
+}
+
+.btn-telegram i {
+    font-size: 20px;
+}
+
+/* Адаптивность */
+@media (max-width: 480px) {
+    .container {
+        padding: 10px;
+    }
+    
+    .actions {
+        flex-direction: column;
+    }
+    
+    .button-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    h1 {
+        font-size: 20px;
+    }
+}

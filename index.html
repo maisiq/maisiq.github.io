@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Telegram Mini App</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Заголовок -->
+        <header>
+            <h1><i class="fas fa-play-circle"></i> Видео Плеер</h1>
+            <p class="subtitle">Простое мини-приложение для Telegram</p>
+        </header>
+
+        <!-- Видео плеер -->
+        <div class="video-container">
+            <video id="mainVideo" controls poster="https://images.unsplash.com/photo-1611605698323-b1e99cfd37ea?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80">
+                <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" type="video/mp4">
+                Ваш браузер не поддерживает видео тег.
+            </video>
+            <div class="video-info">
+                <h3>Big Buck Bunny</h3>
+                <p class="video-desc">Классическое демонстрационное видео от Blender Foundation</p>
+                <div class="video-stats">
+                    <span><i class="fas fa-eye"></i> 1.2M просмотров</span>
+                    <span><i class="fas fa-calendar"></i> 2008 год</span>
+                    <span><i class="fas fa-clock"></i> 10 мин</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Кнопки действий -->
+        <div class="actions">
+            <button class="btn btn-primary" id="playBtn">
+                <i class="fas fa-play"></i> Воспроизвести
+            </button>
+            <button class="btn btn-secondary" id="pauseBtn">
+                <i class="fas fa-pause"></i> Пауза
+            </button>
+            <button class="btn btn-success" id="likeBtn">
+                <i class="fas fa-thumbs-up"></i> Нравится
+            </button>
+        </div>
+
+        <!-- Дополнительные кнопки -->
+        <div class="button-grid">
+            <button class="grid-btn" id="fullscreenBtn">
+                <i class="fas fa-expand"></i>
+                <span>Полный экран</span>
+            </button>
+            <button class="grid-btn" id="shareBtn">
+                <i class="fas fa-share"></i>
+                <span>Поделиться</span>
+            </button>
+            <button class="grid-btn" id="infoBtn">
+                <i class="fas fa-info-circle"></i>
+                <span>Информация</span>
+            </button>
+            <button class="grid-btn" id="themeBtn">
+                <i class="fas fa-moon"></i>
+                <span>Тема</span>
+            </button>
+        </div>
+
+        <!-- Секция с информацией -->
+        <div class="info-section" id="infoSection">
+            <h3><i class="fas fa-info-circle"></i> О приложении</h3>
+            <p>Это демонстрационное мини-приложение для Telegram, показывающее возможности интеграции видео и интерактивных элементов в интерфейс Telegram.</p>
+            <div class="features">
+                <div class="feature">
+                    <i class="fas fa-video"></i>
+                    <span>Видео плеер</span>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-mobile-alt"></i>
+                    <span>Адаптивный дизайн</span>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-palette"></i>
+                    <span>Темная/светлая тема</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Статус -->
+        <div class="status" id="status">
+            <p>Готово к работе!</p>
+        </div>
+
+        <!-- Telegram кнопка -->
+        <button class="btn-telegram" id="tgBackBtn">
+            <i class="fab fa-telegram"></i> Вернуться в Telegram
+        </button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
